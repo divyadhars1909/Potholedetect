@@ -1,0 +1,288 @@
+PROMPT START
+
+Build a modern, production-ready, fully responsive web UI for a project titled:
+
+“Intelligent Pothole Detection and Severity Assessment System”
+
+This is a Smart City AI-based monitoring dashboard used by municipal authorities. The design must look like a real SaaS analytics platform — not a student template.
+
+🔹 Tech Stack
+
+React (Vite)
+
+Tailwind CSS
+
+Framer Motion (for animations)
+
+Chart.js (for analytics)
+
+Leaflet.js (for geo-map)
+
+Lucide React (icons)
+
+Use component-based architecture.
+
+🎨 DESIGN STYLE
+
+Theme: Smart City / Government Infrastructure Dashboard
+Color Palette:
+
+Primary: Deep Blue (#0F172A)
+
+Accent: Electric Blue (#2563EB)
+
+Success: Green
+
+Warning: Orange
+
+Danger: Red
+
+UI Requirements:
+
+Clean spacing
+
+Glassmorphism cards
+
+Rounded-2xl cards
+
+Soft shadows
+
+Smooth hover animations
+
+Minimal gradients
+
+Modern typography
+
+No flashy AI gimmicks
+
+Fully responsive (mobile + tablet + desktop)
+
+🏗️ APPLICATION STRUCTURE
+1️⃣ Authentication Page
+
+Clean login UI
+
+Project logo placeholder
+
+Animated background gradient
+
+Email + Password fields
+
+“Login to Smart Monitoring System” heading
+
+Smooth transition to dashboard
+
+2️⃣ Main Dashboard Layout
+
+Layout:
+
+Fixed Sidebar (Left)
+
+Top Navbar
+
+Main Content Area
+
+📌 Sidebar Navigation
+
+Menu Items:
+
+Dashboard
+
+Live Detection
+
+Severity Analytics
+
+Geo Map View
+
+Reports
+
+System Health
+
+Settings
+
+Active tab highlight animation.
+
+📌 Top Navbar
+
+System Status Indicator (Green dot = Online)
+
+Real-time Detection Counter
+
+Notification Icon
+
+User Profile Dropdown
+
+📊 DASHBOARD PAGE CONTENT
+🔹 1. KPI Cards (Top Section)
+
+Create 5 animated KPI cards:
+
+Total Potholes Detected
+
+High Severity
+
+Medium Severity
+
+Low Severity
+
+Average Detection Latency (ms)
+
+Features:
+
+Animated number counter
+
+Hover elevation
+
+Severity-based color accent
+
+🔹 2. Live Detection Panel
+
+Simulate:
+
+Camera frame placeholder
+
+Animated bounding box detection overlay
+
+Confidence score
+
+Severity badge (Red / Orange / Green)
+
+“AI Model: CNN + Transformer” label
+
+🔹 3. Severity Analytics Section
+
+Charts:
+
+Doughnut Chart → Severity distribution
+
+Line Chart → Monthly pothole trend
+
+Bar Chart → Severity vs Traffic Density
+
+Smooth chart animations on load.
+
+🔹 4. Interactive Map View (Leaflet)
+
+Show geo-tagged pothole markers
+
+Color-coded markers:
+
+Red = High severity
+
+Orange = Medium
+
+Green = Low
+
+Popup displays:
+
+GPS Coordinates
+
+Depth (cm)
+
+Width (cm)
+
+Timestamp
+
+Repair Priority Score
+
+🔹 5. Recent Detections Table
+
+Columns:
+
+Detection ID
+
+Location
+
+Depth
+
+Severity
+
+Timestamp
+
+Status (Pending / Scheduled / Repaired)
+
+Include:
+
+Status badges
+
+Hover highlight
+
+Scrollable table
+
+⚙️ SYSTEM HEALTH PAGE
+
+Display:
+
+Edge Device Status
+
+Model Inference Time
+
+Cloud Sync Status
+
+Data Throughput
+
+CPU / GPU utilization (dummy progress bars)
+
+🌙 Extra Features
+
+Dark/Light mode toggle
+
+Smooth page transitions
+
+Skeleton loading placeholders
+
+Real-time dummy data simulation (using setInterval)
+
+Fully mobile responsive
+
+Reusable components
+
+🧩 COMPONENT STRUCTURE
+
+Create reusable components:
+
+Sidebar.jsx
+
+Navbar.jsx
+
+KpiCard.jsx
+
+DetectionCard.jsx
+
+ChartCard.jsx
+
+MapView.jsx
+
+StatusBadge.jsx
+
+DataTable.jsx
+
+Organize clean folder structure:
+
+components/
+
+pages/
+
+data/
+
+utils/
+
+🎯 FINAL GOAL
+
+The UI should look like a real Smart Infrastructure Monitoring SaaS platform used by a government authority.
+
+It must:
+
+Feel premium
+
+Look production-ready
+
+Be scalable
+
+Be clean and professional
+
+Not look like a beginner college project
+
+Use dummy JSON data for simulation.
+
+PROMPT END
